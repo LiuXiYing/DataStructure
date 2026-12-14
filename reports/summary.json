@@ -93,24 +93,31 @@
     },
     "Lab21": {
       "deadline": "2026-12-11T00:00:00+08:00",
-      "finalized": 36,
+      "finalized": 37,
       "mode": "tiered",
-      "receipts": 36,
-      "scored": 36
+      "receipts": 37,
+      "scored": 37
     },
     "Lab22": {
       "deadline": "2026-12-15T00:00:00+08:00",
-      "finalized": 28,
+      "finalized": 34,
       "mode": "tiered",
-      "receipts": 28,
-      "scored": 28
+      "receipts": 34,
+      "scored": 34
     },
     "Lab23": {
       "deadline": "2026-12-18T00:00:00+08:00",
-      "finalized": 15,
+      "finalized": 24,
       "mode": "tiered",
-      "receipts": 15,
-      "scored": 15
+      "receipts": 24,
+      "scored": 24
+    },
+    "Lab24": {
+      "deadline": "2026-12-22T00:00:00+08:00",
+      "finalized": 8,
+      "mode": "tiered",
+      "receipts": 8,
+      "scored": 8
     },
     "Lab3": {
       "deadline": "2026-09-15T00:00:00+08:00",
@@ -164,6 +171,6 @@
   },
   "course_id": "data-structure",
   "errors": 0,
-  "generated_at": "2026-12-13T08:36:56.624405+00:00",
+  "generated_at": "2026-12-14T09:04:31.067590+00:00",
   "schema_version": 1
 }
