@@ -16,66 +16,66 @@
     },
     "Lab11": {
       "deadline": "2026-10-23T00:00:00+08:00",
-      "finalized": 38,
+      "finalized": 40,
       "mode": "legacy",
-      "receipts": 38,
+      "receipts": 40,
       "scored": 0
     },
     "Lab12": {
       "deadline": "2026-10-27T00:00:00+08:00",
-      "finalized": 38,
+      "finalized": 40,
       "mode": "legacy",
-      "receipts": 38,
+      "receipts": 40,
       "scored": 0
     },
     "Lab13": {
       "deadline": "2026-10-29T00:00:00+08:00",
-      "finalized": 38,
+      "finalized": 40,
       "mode": "legacy",
-      "receipts": 38,
+      "receipts": 40,
       "scored": 0
     },
     "Lab14": {
       "deadline": "2026-10-30T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 39,
       "mode": "legacy",
-      "receipts": 37,
+      "receipts": 39,
       "scored": 0
     },
     "Lab15": {
       "deadline": "2026-11-03T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 39,
       "mode": "legacy",
-      "receipts": 37,
+      "receipts": 39,
       "scored": 0
     },
     "Lab16": {
       "deadline": "2026-11-07T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 39,
       "mode": "legacy",
-      "receipts": 37,
+      "receipts": 39,
       "scored": 0
     },
     "Lab17": {
       "deadline": "2026-11-13T00:00:00+08:00",
-      "finalized": 36,
+      "finalized": 37,
       "mode": "legacy",
-      "receipts": 36,
+      "receipts": 37,
       "scored": 0
     },
     "Lab18": {
       "deadline": "2026-11-24T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 38,
       "mode": "tiered",
-      "receipts": 37,
-      "scored": 37
+      "receipts": 38,
+      "scored": 38
     },
     "Lab19": {
       "deadline": "2026-11-27T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 38,
       "mode": "tiered",
-      "receipts": 37,
-      "scored": 37
+      "receipts": 38,
+      "scored": 38
     },
     "Lab2": {
       "deadline": "2026-09-11T00:00:00+08:00",
@@ -86,58 +86,58 @@
     },
     "Lab20": {
       "deadline": "2026-12-01T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 38,
       "mode": "tiered",
-      "receipts": 37,
-      "scored": 37
+      "receipts": 38,
+      "scored": 38
     },
     "Lab21": {
       "deadline": "2026-12-11T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 38,
       "mode": "tiered",
-      "receipts": 37,
-      "scored": 37
+      "receipts": 38,
+      "scored": 38
     },
     "Lab22": {
       "deadline": "2026-12-15T00:00:00+08:00",
-      "finalized": 34,
+      "finalized": 35,
       "mode": "tiered",
-      "receipts": 34,
-      "scored": 34
+      "receipts": 35,
+      "scored": 35
     },
     "Lab23": {
       "deadline": "2026-12-18T00:00:00+08:00",
-      "finalized": 24,
+      "finalized": 30,
       "mode": "tiered",
-      "receipts": 24,
-      "scored": 24
+      "receipts": 30,
+      "scored": 30
     },
     "Lab24": {
       "deadline": "2026-12-22T00:00:00+08:00",
-      "finalized": 8,
+      "finalized": 14,
       "mode": "tiered",
-      "receipts": 8,
-      "scored": 8
+      "receipts": 14,
+      "scored": 14
     },
     "Lab3": {
       "deadline": "2026-09-15T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab4": {
       "deadline": "2026-09-18T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab5": {
       "deadline": "2026-09-22T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab6": {
@@ -149,9 +149,9 @@
     },
     "Lab7": {
       "deadline": "2026-10-02T00:00:00+08:00",
-      "finalized": 38,
+      "finalized": 40,
       "mode": "legacy",
-      "receipts": 38,
+      "receipts": 40,
       "scored": 0
     },
     "Lab8": {
@@ -163,14 +163,14 @@
     },
     "Lab9": {
       "deadline": "2026-10-16T00:00:00+08:00",
-      "finalized": 39,
+      "finalized": 40,
       "mode": "legacy",
-      "receipts": 39,
+      "receipts": 40,
       "scored": 0
     }
   },
   "course_id": "data-structure",
   "errors": 0,
-  "generated_at": "2026-12-14T09:04:31.067590+00:00",
+  "generated_at": "2026-12-15T15:04:18.332297+00:00",
   "schema_version": 1
 }
