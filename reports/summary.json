@@ -9,73 +9,73 @@
     },
     "Lab10": {
       "deadline": "2026-10-22T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab11": {
       "deadline": "2026-10-23T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab12": {
       "deadline": "2026-10-27T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab13": {
       "deadline": "2026-10-29T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab14": {
       "deadline": "2026-10-30T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab15": {
       "deadline": "2026-11-03T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab16": {
       "deadline": "2026-11-07T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     },
     "Lab17": {
       "deadline": "2026-11-13T00:00:00+08:00",
-      "finalized": 37,
+      "finalized": 38,
       "mode": "legacy",
-      "receipts": 37,
+      "receipts": 38,
       "scored": 0
     },
     "Lab18": {
       "deadline": "2026-11-24T00:00:00+08:00",
-      "finalized": 39,
+      "finalized": 40,
       "mode": "tiered",
-      "receipts": 39,
-      "scored": 39
+      "receipts": 40,
+      "scored": 40
     },
     "Lab19": {
       "deadline": "2026-11-27T00:00:00+08:00",
-      "finalized": 39,
+      "finalized": 40,
       "mode": "tiered",
-      "receipts": 39,
-      "scored": 39
+      "receipts": 40,
+      "scored": 40
     },
     "Lab2": {
       "deadline": "2026-09-11T00:00:00+08:00",
@@ -86,38 +86,45 @@
     },
     "Lab20": {
       "deadline": "2026-12-01T00:00:00+08:00",
-      "finalized": 39,
+      "finalized": 40,
       "mode": "tiered",
-      "receipts": 39,
-      "scored": 39
+      "receipts": 40,
+      "scored": 40
     },
     "Lab21": {
       "deadline": "2026-12-11T00:00:00+08:00",
+      "finalized": 40,
+      "mode": "tiered",
+      "receipts": 40,
+      "scored": 40
+    },
+    "Lab22": {
+      "deadline": "2026-12-15T00:00:00+08:00",
       "finalized": 39,
       "mode": "tiered",
       "receipts": 39,
       "scored": 39
     },
-    "Lab22": {
-      "deadline": "2026-12-15T00:00:00+08:00",
-      "finalized": 36,
-      "mode": "tiered",
-      "receipts": 36,
-      "scored": 36
-    },
     "Lab23": {
       "deadline": "2026-12-18T00:00:00+08:00",
-      "finalized": 32,
+      "finalized": 35,
       "mode": "tiered",
-      "receipts": 32,
-      "scored": 32
+      "receipts": 35,
+      "scored": 35
     },
     "Lab24": {
       "deadline": "2026-12-22T00:00:00+08:00",
-      "finalized": 23,
+      "finalized": 31,
       "mode": "tiered",
-      "receipts": 23,
-      "scored": 23
+      "receipts": 31,
+      "scored": 31
+    },
+    "Lab25": {
+      "deadline": "2026-12-25T00:00:00+08:00",
+      "finalized": 0,
+      "mode": "tiered",
+      "receipts": 0,
+      "scored": 0
     },
     "Lab3": {
       "deadline": "2026-09-15T00:00:00+08:00",
@@ -163,14 +170,14 @@
     },
     "Lab9": {
       "deadline": "2026-10-16T00:00:00+08:00",
-      "finalized": 40,
+      "finalized": 41,
       "mode": "legacy",
-      "receipts": 40,
+      "receipts": 41,
       "scored": 0
     }
   },
   "course_id": "data-structure",
   "errors": 0,
-  "generated_at": "2026-12-16T09:16:15.283787+00:00",
+  "generated_at": "2026-12-17T01:29:10.041198+00:00",
   "schema_version": 1
 }
