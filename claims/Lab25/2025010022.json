@@ -1,0 +1,21 @@
+{
+  "assignment_id": "Lab25",
+  "course_id": "data-structure",
+  "created_at": "2026-12-19T12:22:22.215402+00:00",
+  "eligibility": "ELIGIBLE",
+  "eligibility_rule_version": "v1",
+  "event_at": "2026-12-19T12:21:27+00:00",
+  "files": [
+    {
+      "blob_sha": "f3b081d38b2b504c63d593057ea0262991f74050",
+      "path": "2025010022施睿/Lab25/Lab25.md"
+    }
+  ],
+  "github_login": "User-498",
+  "head_sha": "cd3fa58f261bae258bd93ac3bdaeff3c99e32149",
+  "pr_number": 1156,
+  "schema_version": 1,
+  "source_workflow_run_id": 50486756349,
+  "student_id": "2025010022",
+  "verified_from": "trusted_gitHub_event_and_exact_sha"
+}
