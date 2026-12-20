@@ -121,10 +121,10 @@
     },
     "Lab25": {
       "deadline": "2026-12-25T00:00:00+08:00",
-      "finalized": 9,
+      "finalized": 14,
       "mode": "tiered",
-      "receipts": 9,
-      "scored": 9
+      "receipts": 14,
+      "scored": 14
     },
     "Lab3": {
       "deadline": "2026-09-15T00:00:00+08:00",
@@ -178,6 +178,6 @@
   },
   "course_id": "data-structure",
   "errors": 0,
-  "generated_at": "2026-12-19T23:03:42.729292+00:00",
+  "generated_at": "2026-12-20T23:33:14.533747+00:00",
   "schema_version": 1
 }
