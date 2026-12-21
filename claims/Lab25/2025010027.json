@@ -1,0 +1,21 @@
+{
+  "assignment_id": "Lab25",
+  "course_id": "data-structure",
+  "created_at": "2026-12-21T08:19:34.397434+00:00",
+  "eligibility": "ELIGIBLE",
+  "eligibility_rule_version": "v1",
+  "event_at": "2026-12-21T08:18:45+00:00",
+  "files": [
+    {
+      "blob_sha": "9f728f36759e8b3b737d5c67622f4ca5c394b4a2",
+      "path": "2025010027刘馨远/Lab25/Lab25.md"
+    }
+  ],
+  "github_login": "Naiveg-stack",
+  "head_sha": "bb3feb375cad0d6a7b818e6716559608504b7898",
+  "pr_number": 1169,
+  "schema_version": 1,
+  "source_workflow_run_id": 50758875408,
+  "student_id": "2025010027",
+  "verified_from": "trusted_gitHub_event_and_exact_sha"
+}
